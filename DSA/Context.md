@@ -6,7 +6,7 @@
 6. [[Loops]]
 7. [[Patterns]]
 8. [[Functions and Methods]]
-9. [[Arrays]]
+9. [[Arrays (Part-I)]]
 10. [[Sorting Algorithm]]
 11. [[2D Arrays]]
 12. [[Strings]]
